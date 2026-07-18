@@ -1,0 +1,31 @@
+.main-header { 
+  background-color: white; 
+  border-bottom: 1px solid #eee; 
+  padding: 20px 0; 
+  position: sticky; 
+  top: 0; 
+  z-index: 100;
+}
+.header-wrap { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+.logo { 
+  font-size: 1.5rem; 
+  font-weight: bold; 
+  letter-spacing: 2px; 
+  color: var(--dark); 
+  text-decoration: none; 
+}
+nav a { 
+  text-decoration: none; 
+  color: var(--dark); 
+  margin-left: 20px; 
+  font-size: 0.9rem; 
+  text-transform: uppercase; 
+}
+.cart-link { 
+  color: var(--accent); 
+  font-weight: bold; 
+}

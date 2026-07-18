@@ -1,0 +1,33 @@
+:root {
+  --primary: #d4a373;
+  --secondary: #faedcd;
+  --accent: #e07a5f;
+  --dark: #2f3e46;
+  --light: #fefae0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+body {
+  background-color: #faf9f6;
+  color: var(--dark);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Глобальные флекс-сетки для хедера и футера */
+.header-wrap-global, .footer-wrap-global {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
